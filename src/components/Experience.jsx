@@ -1,11 +1,24 @@
 function Experience() {
   return (
-    <section className="bg-white rounded-xl shadow-lg p-6 border-l-4 border-emerald-500 hover:scale-[1.02] transition-transform duration-200">
-      <h2 className="text-2xl font-semibold text-slate-800 mb-3">Досвід та навички</h2>
-      <ul className="space-y-2 text-slate-600">
-        <li><span className="font-bold text-slate-800">Мови програмування:</span> Python, C#, JavaScript, HTML/CSS</li>
-        <li><span className="font-bold text-slate-800">Інструменти:</span> Git, VS Code, Vite</li>
-        <li><span className="font-bold text-slate-800">Практичний досвід:</span> Навчальні проєкти з веброзробки та кібербезпеки</li>
+    <section>
+      <h2>Досвід роботи</h2>
+      <p>Комерційного досвіду поки немає. Навчальні проєкти:</p>
+      <ul>
+        <li>
+          <h3>Лабораторні роботи з Python</h3>
+          <p>Навчальні завдання в межах університетського курсу.</p>
+        </li>
+        <li>
+          <h3>Лабораторні роботи з C#</h3>
+          <p>Навчальні завдання в межах університетського курсу.</p>
+        </li>
+        <li>
+          <h3>Лабораторна робота з вебпрограмування</h3>
+          <p>
+            HTML-резюме та його перенесення на React, робота
+            з системою контролю версій Git (виконується зараз).
+          </p>
+        </li>
       </ul>
     </section>
   );
